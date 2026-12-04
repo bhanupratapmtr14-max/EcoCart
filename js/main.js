@@ -1,4 +1,4 @@
-const API_BASE = "http://localhost:5001"; // Backend URL
+const API_BASE = "https://ecocart-backend-ppjp.onrender.com"; // Backend URL
 
 const products = [
  {id:1,name:"Bamboo Toothbrush Set",category:"Bamboo",type:"Personal care",price:199,rating:"★★★★★",tag:"BESTSELLER",image:"https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=700&q=80"},
